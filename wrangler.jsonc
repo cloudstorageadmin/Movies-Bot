@@ -12,7 +12,7 @@
       "binding": "DB",
       "database_name": "movies-db",
       // IMPORTANT: replace this with your full 36-character D1 database UUID from the Cloudflare dashboard
-      "database_id": "32a0c9b6-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
+      "database_id": "32a0c9b6-36f4-4a82-9af1-6a060ac2030d"
     }
   ]
 }
